@@ -1,0 +1,9 @@
+﻿© 2026 Fakysikk — Rust Sky EU
+Original contributions, launcher design and documentation, to the extent protected. All rights reserved.
+You may install and use this release free of charge for personal play. Share the official release link.
+These terms do not limit your rights under the licenses of Sky Co-op or any third-party components.
+Sky Co-op © 2021 Filigrani. See licenses/SkyCoop-MIT.txt. The Long Dark belongs to Hinterland Studio.
+
+© 2026 Fakysikk — оригинальные изменения, оформление лаунчера и документация в пределах прав автора.
+Разрешено бесплатное использование для личной игры. Делитесь ссылкой на выпуск.
+Условия лицензий исходного проекта и сторонних компонентов сохраняют силу.
