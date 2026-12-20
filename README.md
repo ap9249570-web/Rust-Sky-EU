@@ -4,6 +4,8 @@
 
 **Rust Sky EU • Fakysikk • 1.2.4 Public Beta**
 
+[**Discord Rust Sky EU**](https://discord.gg/XNqTwVnsyF) · Найти напарника, задать вопрос или сообщить об ошибке.
+
 RU — Русский в начале  ·  [EN — English guide below](#english-guide)
 
 Хочется пережить метель с другом? Я недавно собрал Rust Sky EU. Это бесплатный неофициальный кооп для всех, кто хочет пройти «Выживание» вдвоём. В одном мире два места — хост и друг. Сюжетная кампания не поддерживается.
@@ -36,6 +38,8 @@ RU — Русский в начале  ·  [EN — English guide below](#english
 Нашли баг? Пишите в комментарии Steam или в [GitHub Issues](https://github.com/ap9249570-web/Rust-Sky-EU/issues). Укажите версии игры и мода, кто был хостом, локацию и действия перед ошибкой. Не публикуйте IP, пароль и полные журналы. Постараюсь воспроизвести и исправить. Делитесь руководством с друзьями!
 
 ## English guide
+
+[**Join Rust Sky EU on Discord**](https://discord.gg/XNqTwVnsyF) · Find a partner, ask a question or report a bug.
 
 **[Download the Windows launcher](https://github.com/ap9249570-web/Rust-Sky-EU/releases/download/v1.2.4/Rust-Sky-EU.exe)**
 
