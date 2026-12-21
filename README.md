@@ -1,5 +1,7 @@
 # [RU / EN] КООП ДЛЯ ВСЕХ — The Long Dark на двоих | Co-op for Everyone • Rust Sky EU
 
+[**Сайт проекта**](https://ap9249570-web.github.io/Rust-Sky-EU/?lang=ru) · [**Українською**](https://ap9249570-web.github.io/Rust-Sky-EU/?lang=uk) · [**English website**](https://ap9249570-web.github.io/Rust-Sky-EU/?lang=en)
+
 <img align="right" width="160" src="Coop.png" alt="CO-OP · 2 players">
 
 **Rust Sky EU • Fakysikk • 1.2.4 Public Beta**
@@ -10,7 +12,7 @@ RU — Русский в начале  ·  [EN — English guide below](#english
 
 Хочется пережить метель с другом? Я недавно собрал Rust Sky EU. Это бесплатный неофициальный кооп для всех, кто хочет пройти «Выживание» вдвоём. В одном мире два места — хост и друг. Сюжетная кампания не поддерживается.
 
-[Все выпуски](https://github.com/ap9249570-web/Rust-Sky-EU/releases)
+[Предложить идею](https://github.com/ap9249570-web/Rust-Sky-EU/issues/1) · [Все выпуски](https://github.com/ap9249570-web/Rust-Sky-EU/releases)
 
 **[Скачать Rust-Sky-EU.exe · 1.2.4](https://github.com/ap9249570-web/Rust-Sky-EU/releases/download/v1.2.4/Rust-Sky-EU.exe)**
 
@@ -38,6 +40,8 @@ RU — Русский в начале  ·  [EN — English guide below](#english
 Нашли баг? Пишите в комментарии Steam или в [GitHub Issues](https://github.com/ap9249570-web/Rust-Sky-EU/issues). Укажите версии игры и мода, кто был хостом, локацию и действия перед ошибкой. Не публикуйте IP, пароль и полные журналы. Постараюсь воспроизвести и исправить. Делитесь руководством с друзьями!
 
 ## English guide
+
+[Setup on the website](https://ap9249570-web.github.io/Rust-Sky-EU/?lang=en#setup) · [Suggest a feature](https://github.com/ap9249570-web/Rust-Sky-EU/issues/1)
 
 [**Join Rust Sky EU on Discord**](https://discord.gg/XNqTwVnsyF) · Find a partner, ask a question or report a bug.
 
