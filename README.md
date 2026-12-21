@@ -4,7 +4,7 @@
 
 <img align="right" width="160" src="Coop.png" alt="CO-OP · 2 players">
 
-**Rust Sky EU • Fakysikk • 1.2.4 Public Beta**
+**Rust Sky EU • Fakysikk • 1.3.0 Public Beta**
 
 [**Discord Rust Sky EU**](https://discord.gg/XNqTwVnsyF) · Найти напарника, задать вопрос или сообщить об ошибке.
 
@@ -14,7 +14,16 @@ RU — Русский в начале  ·  [EN — English guide below](#english
 
 [Предложить идею](https://github.com/ap9249570-web/Rust-Sky-EU/issues/1) · [Все выпуски](https://github.com/ap9249570-web/Rust-Sky-EU/releases)
 
-**[Скачать Rust-Sky-EU.exe · 1.2.4](https://github.com/ap9249570-web/Rust-Sky-EU/releases/download/v1.2.4/Rust-Sky-EU.exe)**
+**[Скачать Rust-Sky-EU.exe · 1.3.0](https://github.com/ap9249570-web/Rust-Sky-EU/releases/download/v1.3.0/Rust-Sky-EU.exe)**
+
+**Правила нового мира.** На обоих ПК нужна 1.3.0. Сначала сделайте копию сохранений. Хост выбирает «Новая игра» → «Правила мира». Старые миры сохраняют прежние правила.
+
+- **Личный** даёт каждому свою стартовую добычу. **Классика** оставляет по техническому рюкзаку каждому, остальная добыча общая при ×1.
+- **Баланс** даёт каждому еду, лекарства, одежду и технический рюкзак. Оружие, патроны и инструменты делите на двоих.
+- **Хардкор** предлагает общую добычу при ×0,5 без помощи стимулятором. В режиме **Последний выживший** игроки стартуют отдельно, первый погибший проигрывает.
+- Вручную можно изменить категории добычи, обмен, совместный старт, урон другу и помощь стимулятором. Множитель от ×0,5 до ×3 влияет на шанс случайных находок и размер стопок в ящиках. Точное число вещей зависит от мира.
+
+Серверные проверки пройдены. Меню и новые правила ещё нужно проверить в игре на двух ПК. Начните с тестового мира.
 
 ## Установка на обоих ПК
 
@@ -27,9 +36,9 @@ RU — Русский в начале  ·  [EN — English guide below](#english
 ## Как встретиться
 
 1. Хост создаёт частную сеть Radmin VPN, друг входит в неё. Передавайте пароль только друг другу. Проверьте, что оба ПК видны в сети.
-2. Хост выбирает «Мультиплеер» → «Создать сервер» → «Новая игра» → «Выживание». Создайте персонажа и дождитесь появления в мире.
+2. Хост выбирает «Мультиплеер» → «Создать сервер» → «Новая игра» → «Правила мира» → «Продолжить» → «Выживание». Создайте персонажа и дождитесь появления в мире.
 3. Друг выбирает «Мультиплеер» → «Присоединиться» и вводит адрес хоста из Radmin VPN вида 26.x.x.x. Если соединения нет, проверьте версии и доступ игры через интерфейс Radmin VPN. Игра использует UDP 37855, голос — UDP 37850.
-4. На старте нового мира вы появитесь вместе. Для разговора удерживайте V. На запрос ускорения времени отвечайте Y или N. Стартовая добыча в ящиках у каждого своя. Если положить вещь в обысканный ящик, её сможет забрать напарник.
+4. Удерживайте V для разговора, нажимайте Y или N для голосования за пропуск времени. Если включён обмен в ящиках, оставьте вещь в обысканном ящике для друга.
 
 ## Как продолжить и сообщить об ошибке
 
@@ -51,7 +60,16 @@ RU — Русский в начале  ·  [EN — English guide below](#english
 
 [**Join Rust Sky EU on Discord**](https://discord.gg/XNqTwVnsyF) · Find a partner, ask a question or report a bug.
 
-**[Download the Windows launcher](https://github.com/ap9249570-web/Rust-Sky-EU/releases/download/v1.2.4/Rust-Sky-EU.exe)**
+**[Download the Windows launcher](https://github.com/ap9249570-web/Rust-Sky-EU/releases/download/v1.3.0/Rust-Sky-EU.exe)**
+
+**New world rules.** Back up your saves and update both PCs to 1.3.0. The host chooses New Game → World rules. Existing worlds keep their previous rules.
+
+- **Personal** gives each player their own starting loot. **Classic** shares loot at 1× with one technical backpack per player.
+- **Balanced** gives each player food, meds, clothing and a technical backpack. You share tools, guns and ammo.
+- **Hardcore** uses shared loot at 0.5× with stim revival off. **Last survivor** starts you apart and the first player to die loses.
+- Customize loot categories, item sharing, starting together, friendly fire and stim revival. The 0.5× to 3× multiplier changes random spawn chances and container stack sizes. Exact item counts vary.
+
+Server tests passed. The in-game menu and new rules still need a full two-PC playthrough. Please start a test world.
 
 I recently put together Rust Sky EU, a free, unofficial co-op mod. Each world supports **two players, one host and one guest**. Survival only. Both players need their own Steam copy on Windows x64. Tested with The Long Dark 2.61, build 191146. Allow about 4.3 GB per PC plus backup space.
 
@@ -61,7 +79,7 @@ I recently put together Rust Sky EU, a free, unofficial co-op mod. Each world su
 4. Keep Steam running and select Play. The first launch can take several minutes. For English in-game messages, select English in the game as well.
 5. The host creates a private Radmin VPN network and the guest joins. Check that both PCs are online. The host opens Multiplayer, hosts a new Survival game and enters the world. Start with a test world.
 6. The guest selects Join and enters the host’s Radmin VPN address, such as 26.x.x.x. Check matching versions and Radmin VPN access if connecting fails. The game uses UDP 37855 and voice uses UDP 37850.
-7. You start together in a new world. Hold V to talk and press Y or N to vote on time skips. Each player gets personal starting loot. Leave an item in a searched container to share it.
+7. Hold V to talk and press Y or N to vote on time skips. With Share deposits enabled, leave an item in a searched container for your friend.
 8. Close containers, select Save in the pause menu and wait for confirmation. The same host loads the world next time and the guest rejoins. Each character resumes at their saved position.
 
 This is a new beta. Door transitions still need two-PC testing. If the floor disappears, avoid manual saves and rejoin. Tell me about bugs in Steam comments or [GitHub Issues](https://github.com/ap9249570-web/Rust-Sky-EU/issues). Include both versions, host or guest, location and steps. Keep IP addresses, passwords and full logs private. I’ll try to reproduce and fix the issue. Share this guide with a friend!
