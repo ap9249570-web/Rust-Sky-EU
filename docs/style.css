@@ -6,3 +6,10 @@
 @media(max-width:720px){.wrap{width:90%}.bar{height:65px}.brand{font-size:14px;gap:6px}.brand svg{width:32px}.langs button{padding:6px 8px;font-size:12px}.hero{display:block;padding:36px 0 0;min-height:635px;background:linear-gradient(#071420 3%,#071420ea 30%,transparent 65%),url(night.png) 74% bottom/auto 420px no-repeat}.over{font-size:11px;letter-spacing:2px}h1{font-size:12.5vw;margin:10px 0}.intro{font-size:17px}.actions{margin:20px 0 9px;gap:10px}.cta,.ghost{font-size:14px;min-height:47px;padding:0 13px;gap:6px}.meta{font-size:12px}.features{grid-template-columns:1fr;gap:17px;padding:21px 10px}.features article{border:none;gap:17px}.block{padding:48px 0}.links{gap:16px}.actions .ghost{border:none;background:none;padding:0 4px}.cta svg{width:17px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.snow{animation:none}}
 h1{font-weight:normal;letter-spacing:.015em;word-spacing:.04em;font-family:Impact,"Arial Black",system-ui,sans-serif}@supports not (font:1em Impact){h1{font-weight:900}}
+
+.tipbox{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:32px;align-items:center;background:#102434;padding:clamp(18px,3vw,40px);border:1px solid #294052;border-radius:14px}
+.tipbox img{border:none;max-width:180px;border-radius:6px;justify-self:center}
+#address{display:block;overflow-wrap:anywhere;user-select:all;color:#b1ebd2;font-size:16px}
+#copy{margin:16px 8px 0 0;background:#ffb16d;color:#071420;padding:13px 18px;font-size:15px}
+.tipbox .notice{font-size:14px;color:#ffd2a9;margin-bottom:0}
+@media(max-width:720px){.tipbox{grid-template-columns:minmax(0,1fr);gap:20px}}

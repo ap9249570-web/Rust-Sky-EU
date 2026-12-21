@@ -39,6 +39,12 @@ RU — Русский в начале  ·  [EN — English guide below](#english
 
 Нашли баг? Пишите в комментарии Steam или в [GitHub Issues](https://github.com/ap9249570-web/Rust-Sky-EU/issues). Укажите версии игры и мода, кто был хостом, локацию и действия перед ошибкой. Не публикуйте IP, пароль и полные журналы. Постараюсь воспроизвести и исправить. Делитесь руководством с друзьями!
 
+### [Поддержать Fakysikk](https://ap9249570-web.github.io/Rust-Sky-EU/?lang=ru#support)
+
+Добровольная благодарность автору без бонусов. Мод бесплатный для всех. Только **USDT в сети TON**.
+
+`UQCbjctNgKYop-J8CwV89el0a-6Z-Axk_t0EkBFr3xoaNlmW`
+
 ## English guide
 
 [Setup on the website](https://ap9249570-web.github.io/Rust-Sky-EU/?lang=en#setup) · [Suggest a feature](https://github.com/ap9249570-web/Rust-Sky-EU/issues/1)
@@ -59,5 +65,11 @@ I recently put together Rust Sky EU, a free, unofficial co-op mod. Each world su
 8. Close containers, select Save in the pause menu and wait for confirmation. The same host loads the world next time and the guest rejoins. Each character resumes at their saved position.
 
 This is a new beta. Door transitions still need two-PC testing. If the floor disappears, avoid manual saves and rejoin. Tell me about bugs in Steam comments or [GitHub Issues](https://github.com/ap9249570-web/Rust-Sky-EU/issues). Include both versions, host or guest, location and steps. Keep IP addresses, passwords and full logs private. I’ll try to reproduce and fix the issue. Share this guide with a friend!
+
+### [Support Fakysikk](https://ap9249570-web.github.io/Rust-Sky-EU/?lang=en#support)
+
+Tips are optional and give no perks. The mod is free for everyone. **USDT on TON only**.
+
+`UQCbjctNgKYop-J8CwV89el0a-6Z-Axk_t0EkBFr3xoaNlmW`
 
 © 2026 Fakysikk · Rust Sky EU. Based on [Sky Co-op Reborn](https://github.com/Filigrani/SkyCoop) by Filigrani and REDcat. The Long Dark belongs to Hinterland Studio. This is an independent community project.

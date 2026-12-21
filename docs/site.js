@@ -20,14 +20,25 @@ en:['Setup','Updates','Community','Survive the Canadian wilderness together. A f
 const el=id=>document.getElementById(id);
 let lang,total;
 function stats(){if(total!=null)el('count').textContent=words[lang][20]+' — '+total.toLocaleString(lang)}
+const tips={
+ru:['♡ Поддержать Fakysikk','Добровольная благодарность автору. Мод полностью бесплатный. Перевод не даёт бонусов или раннего доступа.','Скопировать адрес','Только USDT в сети TON. QR-код содержит только адрес. Перед отправкой проверьте сеть, валюту и адрес в кошельке.','Скопировано','Скопируйте адрес вручную'],
+uk:['♡ Підтримати Fakysikk','Добровільна подяка автору. Мод повністю безкоштовний. Переказ не дає бонусів чи раннього доступу.','Скопіювати адресу','Лише USDT у мережі TON. QR-код містить тільки адресу. Перед переказом перевірте мережу, валюту й адресу в гаманці.','Скопійовано','Скопіюйте адресу вручну'],
+en:['♡ Support Fakysikk','Tips are optional. The mod is free for everyone. There are no perks or early access for tipping.','Copy address','Only send USDT on the TON network. The QR code contains the address only. Check the network, token and address in your wallet before sending.','Copied','Copy the address manually']
+};
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(el('address').textContent);el('feedback').textContent=tips[lang][4]}
+ catch{el('feedback').textContent=tips[lang][5]}
+};
 function show(l){
+ el('feedback').textContent='';
+ document.querySelectorAll('[data-tip]').forEach(x=>x.textContent=tips[l][x.dataset.tip]);
  lang=l;document.documentElement.lang=l;
  document.querySelectorAll('[data-i]').forEach(x=>x.textContent=words[l][x.dataset.i]);
- document.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.lang===l));
+ document.querySelectorAll('.langs button').forEach(x=>x.setAttribute('aria-pressed',x.lang===l));
  el('steps').replaceChildren(...words[l].slice(21).map(t=>Object.assign(document.createElement('li'),{textContent:t})));
  el('zoom').href=el('preview').src=l+'.png';stats()
 }
-document.querySelectorAll('button').forEach(x=>x.onclick=()=>{show(x.lang);history.replaceState(null,'','?lang='+x.lang+location.hash)});
+document.querySelectorAll('.langs button').forEach(x=>x.onclick=()=>{show(x.lang);history.replaceState(null,'','?lang='+x.lang+location.hash)});
 let requested=new URLSearchParams(location.search).get('lang');
 show(Object.hasOwn(words,requested)?requested:'ru');
 const repo='ap9249570-web/Rust-Sky-EU', base='https://github.com/'+repo+'/releases/';
